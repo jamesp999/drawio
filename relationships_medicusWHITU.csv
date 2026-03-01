@@ -1,0 +1,24 @@
+﻿fk_table,fk_column,pk_table,pk_column,constraint_name,update_rule,delete_rule
+public.beds_status,admission_id,public.pat,id,beds_status_pat_fk,CASCADE,CASCADE
+public.daily,pat_id,public.pat,id,daily_pat_fk,CASCADE,CASCADE
+public.ecls_cannulas,mode_id,public.ecls_modes,id,ecls_cannulas_mode_fk,CASCADE,CASCADE
+public.ecls_dx,run_id,public.ecls_runs,id,ecls_dx_run_fk,CASCADE,CASCADE
+public.ecls_dx_proc_details,dx_id,public.ecls_dx,id,ecls_dx_fk,CASCADE,CASCADE
+public.ecls_equipment,run_id,public.ecls_runs,id,ecls_equipment_run_fk,CASCADE,CASCADE
+public.ecls_infections,run_id,public.ecls_runs,id,ecls_infections_run_fk,CASCADE,CASCADE
+public.ecls_modes,run_id,public.ecls_runs,id,ecls_modes_run_fk,CASCADE,CASCADE
+public.ecls_runs,admission_id,public.pat,id,ecls_runs_pat_fk,CASCADE,CASCADE
+public.follow_up,admission_id,public.pat,id,follow_up_pat_fk,CASCADE,CASCADE
+public.groups,hospital_id,public.hospitals,id,groups_hospital_id_foreign,CASCADE,CASCADE
+public.groups_items,group_id,public.groups,id,groups_items_group_id_foreign,NO ACTION,CASCADE
+public.groups_items_data,assessment_id,public.daily,id,groups_items_data_daily_fk,CASCADE,CASCADE
+public.groups_items_data,admission_id,public.pat,id,groups_items_data_pat_fk,CASCADE,CASCADE
+public.groups_items_data,run_id,public.ecls_runs,id,groups_items_data_run_fk,CASCADE,CASCADE
+public.groups_items_fields,item_id,public.groups_items,id,groups_items_fields_item_id_foreign,NO ACTION,CASCADE
+public.license_control,hos_id,public.hospitals,id,license_control_hos_id_foreign,NO ACTION,CASCADE
+public.listing_columns,hos_id,public.hospitals,id,listing_columns_hos_id_foreign,CASCADE,CASCADE
+public.lists,hos_id,public.hospitals,id,list_hos_id_foreign,CASCADE,CASCADE
+public.notes,admission_id,public.pat,id,notes_pat_fk,CASCADE,CASCADE
+public.user_groups_permissions,group_id,public.user_groups,id,user_groups_permissions_group_id_foreign,NO ACTION,CASCADE
+public.user_groups_permissions,permission_id,public.permissions,id,user_groups_permissions_permission_id_foreign,NO ACTION,CASCADE
+public.users,group_id,public.user_groups,id,users_group_id_foreign,NO ACTION,CASCADE
